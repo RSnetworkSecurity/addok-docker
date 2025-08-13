@@ -1,4 +1,4 @@
-FROM redis:7
+FROM redis:8
 
 COPY redis.conf /usr/local/etc/redis/redis.conf
 
